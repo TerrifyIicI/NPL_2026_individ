@@ -1,0 +1,10 @@
+[package]
+name = "fnv_search"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "fnv_search"
+path = "hash_search.rs"
+
+[dependencies]
